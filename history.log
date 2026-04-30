@@ -1,0 +1,6 @@
+{"totalWords":11,"positivePercent":0,"negativePercent":9,"neutralPercent":91,"metrics":{"polarity":-0.091,"subjectivity":0.091},"timestamp":"2026-04-19T19:54:03.129Z"}
+{"totalWords":5,"positivePercent":0,"negativePercent":20,"neutralPercent":80,"metrics":{"polarity":-0.2,"subjectivity":0.2},"timestamp":"2026-04-19T20:04:29.227Z"}
+{"totalWords":39,"positivePercent":29,"negativePercent":0,"neutralPercent":71,"metrics":{"score":11,"comparative":0.289,"positiveWords":["recommend","excellent","seamless","brilliant"],"negativeWords":[]},"timestamp":"2026-04-19T20:10:55.798Z"}
+{"totalWords":5,"positivePercent":0,"negativePercent":80,"neutralPercent":20,"metrics":{"score":-4,"comparative":-0.8,"positiveWords":[],"negativeWords":["depressed","sad"]},"timestamp":"2026-04-19T20:11:23.414Z"}
+{"totalWords":5,"positivePercent":0,"negativePercent":80,"neutralPercent":20,"metrics":{"score":-4,"comparative":-0.8,"positiveWords":[],"negativeWords":["depressed","sad"]},"timestamp":"2026-04-27T09:27:48.987Z"}
+{"totalWords":7,"positivePercent":100,"negativePercent":0,"neutralPercent":0,"metrics":{"score":8,"comparative":1.143,"positiveWords":["fantastic","fabulous"],"negativeWords":[]},"timestamp":"2026-04-27T09:28:34.328Z"}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentix v3.0 | Premium Analytics</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Gradients -->
+    <div class="glass-bg"></div>
+
+    <div class="app-container">
+        
+        <div class="glass-card analysis-card">
+            <header class="card-header">
+                <div class="logo">
+                    <i class="fa-solid fa-chart-pie logo-icon"></i>
+                    <h1>Sentix <span class="badge">v3.0</span></h1>
+                </div>
+                <p class="subtitle">Premium semantic analysis powered by AFINN lexicography.</p>
+            </header>
+
+            <!-- Input Section -->
+            <section id="input-section">
+                <form id="analyze-form">
+                    <div class="textarea-wrapper">
+                        <textarea id="text-input" placeholder="Initiate text scan... (Minimum 5 words)"></textarea>
+                        <div class="word-count-badge"><span id="word-count">0</span>/500</div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" id="analyze-btn" class="btn btn-glow" disabled>
+                            <i class="fa-solid fa-bolt"></i> Run Premium Scan
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Loading State -->
+            <section id="loading-state" class="loading-state hidden">
+                <div class="loader-ring"></div>
+                <p>Quantifying Semantics...</p>
+            </section>
+
+            <!-- Results Dashboard -->
+            <section id="results-dashboard" class="results-dashboard hidden">
+                
+                <!-- Textual Pulse Diagnosis -->
+                <div class="diagnosis-box">
+                    <h4>Overall Pulse</h4>
+                    <h2 id="overall-pulse-text">Calculating...</h2>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="glass-module stat-box">
+                        <span class="stat-title">AFINN Score</span>
+                        <span class="stat-value" id="score-val">0</span>
+                    </div>
+                    <div class="glass-module stat-box">
+                        <span class="stat-title">Comparative</span>
+                        <span class="stat-value" id="comparative-val">0.00</span>
+                    </div>
+                </div>
+
+                <!-- Detected Keywords Section -->
+                <div class="glass-module keywords-module">
+                    <h4>Detected Signals</h4>
+                    <div class="keyword-groups">
+                        <div class="keyword-col">
+                            <span class="col-title text-positive">Positive</span>
+                            <div id="positive-pills" class="pill-container">
+                                <!-- JS Injected -->
+                            </div>
+                        </div>
+                        <div class="keyword-col">
+                            <span class="col-title text-negative">Negative</span>
+                            <div id="negative-pills" class="pill-container">
+                                <!-- JS Injected -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chart Section -->
+                <div class="glass-module visualization-module">
+                    <h4>Sentiment Weighting</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="sentimentChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="actions-footer">
+                    <button id="reset-btn" class="btn btn-outline">
+                        <i class="fa-solid fa-rotate-left"></i> Run New Scan
+                    </button>
+                </div>
+
+            </section>
+        </div>
+    </div>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
